@@ -14,7 +14,7 @@ I’m based in Baku, Azerbaijan (he/him). I practice in HackTheBox and TryHackMe
 
 ## Tools
 
-- **OS & languages** — Kali Linux, Linux/Bash, Python, Java
+- **OS & languages** — Kali Linux, Linux/Bash, Windows/Powershell, Python, Java
 - **Recon & scanning** — Nmap, Gobuster, ffuf, Katana, Nikto, Nuclei, Nessus
 - **Web** — Burp Suite, Postman
 - **Exploitation & AD** — Metasploit Framework, BloodHound, Mimikatz
