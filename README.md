@@ -1,6 +1,6 @@
 # Rasul Kazimov
 
-Junior Penetration Tester · Starting an internship · Open to junior roles
+Junior Penetration Tester
 
 ## About
 
