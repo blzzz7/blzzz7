@@ -1,62 +1,43 @@
-<div align="center">
+# Rasul Kazimov
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:00ff41&height=120&section=header&text=blzzz7&fontColor=00ff41&fontSize=42&fontAlignY=65&desc=root@system:~$&descAlignY=85&descSize=16&descColor=00ff41" width="100%"/>
+Junior Penetration Tester · Starting an internship · Open to junior roles
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=whoami;%3E+junior+penetration+tester;%3E+breaking+systems+legally;%3E+finding+what+others+miss" alt="Typing SVG" />
+## About
 
-</div>
+I’m based in Baku, Azerbaijan (he/him). I practice in HackTheBox and TryHackMe labs, take part in CTFs, and read writeups to learn how offensive techniques can strengthen defense. I helped build Argus ITDR with a team to apply what I’m learning to identity security. All testing is done in labs or with explicit authorization.
 
-```bash
-> cat about.md
-```
+## Focus areas
 
-- 🛡️ Junior Penetration Tester — learning offense to strengthen defense
-- 🔍 Into recon, web app pentesting, and privilege escalation chains
-- 🧪 Practicing on labs (HTB / TryHackMe style) and CTFs
-- 📖 Always reading writeups, always reversing something
+- Reconnaissance and web application penetration testing
+- Privilege escalation
+- Active Directory and Microsoft Entra ID attack paths
 
-```bash
-> ls ./stack
-```
+## Tools
 
-<div align="center">
+- **OS & languages** — Kali Linux, Linux/Bash, Python, Java
+- **Recon & scanning** — Nmap, Gobuster, ffuf, Katana, Nikto, Nuclei, Nessus
+- **Web** — Burp Suite, Postman
+- **Exploitation & AD** — Metasploit Framework, BloodHound, Mimikatz
+- **Password attacks** — Hashcat, Hydra, John the Ripper
+- **Analysis & OSINT** — Wireshark, Maltego
 
-![](https://skillicons.dev/icons?i=linux,bash,python,kali,wireshark,burpsuite,git&theme=dark)
+## Certifications
 
-</div>
+- **Completed** — [CRTA (CyberWarfare Labs)](https://labs.cyberwarfare.live/credential/achievement/69ff7672bda8afb3718e0873)
+- **Planned** — eJPT, API security certification (planned) <!-- TODO: confirm exact name -->
 
-```bash
-> ./run stats.sh
-```
+## Featured project
 
-<div align="center">
+[**Argus ITDR**](https://github.com/blzzz7/argus-platform) — AI-assisted Identity Threat Detection & Response platform for Microsoft Entra ID, with human-approved response actions.
 
-<img src="https://github-readme-stats.vercel.app/api?username=blzzz7&show_icons=true&theme=dracula&hide_border=true&bg_color=0d1117&icon_color=00ff41&title_color=00ff41&text_color=c9d1d9" width="48%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=blzzz7&layout=compact&theme=dracula&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9" width="35%"/>
+Built by Rasul Kazimov, Huseyn Huseynov, Aydin Erebov, and Ferid Abdullayev. [Live demo](https://argusplatform.streamlit.app)
 
-</div>
+## Writeups
 
-```bash
-> cat ./projects/featured
-```
+Lab writeups: coming soon. [Medium](https://medium.com/@rasulkazimov20)
+<!-- TODO: Link the GitHub writeups repo once it exists. -->
 
-<div align="center">
+## Contact
 
-### 🛰️ [argus-platform](https://github.com/blzzz7/argus-platform)
-ITDR (Identity Threat Detection & Response) layihəsi
-
-</div>
-
-```bash
-> echo "connect --with blzzz7"
-```
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/-blzzz7-00FF41?style=flat-square&logo=github&logoColor=black)](https://github.com/blzzz7)
-[![TryHackMe](https://img.shields.io/badge/-TryHackMe-00FF41?style=flat-square&logo=tryhackme&logoColor=black)](https://tryhackme.com/p/blzz)
-[![HackTheBox](https://img.shields.io/badge/-HackTheBox-00FF41?style=flat-square&logo=hackthebox&logoColor=black)](https://profile.hackthebox.com/profile/019e231d-c3df-737f-9113-efe005e167aa)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00ff41,100:0d1117&height=60&section=footer"/>
+- [Email](mailto:rasulkazimov20@gmail.com) · [LinkedIn](https://www.linkedin.com/in/r%C9%99sul-kaz%C4%B1mov) · [Website](https://rasulkazimov.vercel.app) · [Medium](https://medium.com/@rasulkazimov20)
+- [TryHackMe](https://tryhackme.com/p/blzz) · [HackTheBox](https://profile.hackthebox.com/profile/019e231d-c3df-737f-9113-efe005e167aa)
