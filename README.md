@@ -33,7 +33,7 @@ Built by Rasul Kazimov, Huseyn Huseynov, Aydin Erebov, and Ferid Abdullayev. [Li
 
 ## Writeups
 
-Lab writeups: coming soon. [Medium](https://medium.com/@rasulkazimov20)
+Lab writeups: Check Here - [Medium](https://medium.com/@rasulkazimov20)
 <!-- TODO: Link the GitHub writeups repo once it exists. -->
 
 ## Contact
