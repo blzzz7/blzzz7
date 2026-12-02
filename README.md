@@ -24,7 +24,6 @@ I’m based in Baku, Azerbaijan (he/him). I practice in HackTheBox and TryHackMe
 ## Certifications
 
 - **Completed** — [CRTA (CyberWarfare Labs)](https://labs.cyberwarfare.live/credential/achievement/69ff7672bda8afb3718e0873)
-- **Planned** — eJPT, API security certification (planned) <!-- TODO: confirm exact name -->
 
 ## Featured project
 
